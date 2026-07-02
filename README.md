@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Week 1 - Networking Fundamentals & Network Simulation Tools
 
 ## Network Administration Internship Program
