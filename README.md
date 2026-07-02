@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Week 1 - Networking Fundamentals & Network Simulation Tools
 
 ## Network Administration Internship Program
@@ -52,3 +53,7 @@ Week1-Networking-Fundamentals
 
 Shahzaib
 Network Administration Intern
+=======
+# week1-networking-fundamentals
+Week 1 Internship Assignment - Networking Fundamentals &amp; Network Simulation Tools
+>>>>>>> 830eef92a5842abab3b8710bd4d14b91cf7c47a4
